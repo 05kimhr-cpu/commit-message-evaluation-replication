@@ -1,12 +1,12 @@
 {
   "format_version": 1,
   "prepared_utc": "2026-12-03T09:31:34.782759+00:00",
-  "status": "Prepared for public distribution; not uploaded by this packaging step",
-  "repository_url": null,
+  "status": "Publicly available; package files uploaded to the designated repository",
+  "repository_url": "https://github.com/05kimhr-cpu/commit-message-evaluation-replication",
   "release_tag": null,
   "new_doi": null,
   "article_title": "Human–LLM Alignment and Class-Level Disagreement in Commit-Message Evaluation",
-  "associated_manuscript_pdf_sha256": "d2545fc6262be9da4bc0371e7e595ea6e3acb553d18c012c654ee02d44dd19b8",
+  "associated_manuscript_pdf_sha256": "ebcf755e1e8031183e7b403f936e1db131295190b5332ac96ecd6b06baf1f107",
   "parents": {
     "confidential_supplement": {
       "filename": "EMSE_peer_review_supplement.zip",
@@ -228,16 +228,25 @@
       }
     },
     "README.md": {
-      "sha256": "d9977fb971a9d472c881837d3719916fe2854021dfe105e240fbef08684922db",
+      "sha256": "9d1a6107251ab8887d861a5bfba41a9dc29b4f7f6159e4e8621eb513bd118a49",
       "origin": {
         "transformation": "documentation rewritten for the public file set"
       }
     },
     "SCOPE_AND_RIGHTS.md": {
-      "sha256": "69fc0e2477846ff116b6ec036e1a371abff0f979c596704e0d7817465d3ad6c1",
+      "sha256": "142dd075650fbc5e4a48c255fc46d48ca8fc568514242c99172a5399597f2b7e",
       "origin": {
         "transformation": "documentation rewritten for the public file set"
       }
     }
-  }
+  },
+  "updated_utc": "2026-12-03T10:25:19.664932+00:00",
+  "repository_visibility": "public",
+  "package_uploaded": true,
+  "public_access_verified": true,
+  "repository_status_basis": "Author-confirmed publication and connected GitHub API verification on 2026-12-03; all 24 paths present and all 20 data/code/historical files byte-identical",
+  "public_access_verified_utc": "2026-12-03T10:18:19.262Z",
+  "verified_repository_commit": "a9827af71e0e4457aae8a2a3494db3ebb606b4e1",
+  "primary_public_repository": "https://github.com/05kimhr-cpu/commit-message-evaluation-replication",
+  "legacy_archive_role": "The existing Zenodo DOI identifies the earlier v1.1.0 archive; current download availability is not asserted."
 }
