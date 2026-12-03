@@ -1,0 +1,66 @@
+{
+  "status": "CONFIDENTIAL PEER REVIEW; not a public release",
+  "parent_candidate_sha256": "082dfb3e8786a67b47f248ea5af155a013a5969846bce2b8637a8237ae89d3db",
+  "manuscript_confusion_table_sha256": "9233190baeb00bca3252560758078ddb6b201e965a63725b1c919e5a86cfadfa",
+  "manuscript_confusion_table_name": "tab_confusion.tex",
+  "unchanged_parent_files_sha256": {
+    "data/aggregate_summary.json": "46d1d907e57a4406c5aaea96a362e7bae2ff97b23ecc69db66e6731cbe2a4a6f",
+    "data/predictions/code_nli.jsonl": "da4375bb7180bfe203cf5b6e491c16a142f378609bdfe38f177a43349dd215ab",
+    "data/predictions/dev_reference_metrics.jsonl": "d7d3212cfa5d415885685e570d19828532d6795f03a38e04cb49b4285bea4b97",
+    "data/predictions/judge_14b.jsonl": "3330b459bcdaf8b298750d466d094e9b89fa7b2c966057d4c1eb774661f41ac1",
+    "data/predictions/judge_32b.jsonl": "80178f74d632cfae814796a1e2a323dd41db5769952a2a1317b67f358b1e0516",
+    "data/predictions/judge_codestral.jsonl": "f54982cd4f2480baec06258a13521800355e908141cca08883ab00c170e579ae",
+    "data/predictions/judge_generic_prompt.jsonl": "09b5ba3f26d573d93485d1ec3ed87aa4d66f3fc08a0bccf60e947d6f62821568",
+    "data/predictions/reference_metrics.jsonl": "e2236d5539a810ce93f216ada0d8ba63df02c9649d8358251b321bf92bf5c24b",
+    "historical_code/analyze.py": "bc23d57bf940f19132ef39f12f9dd4ef8cc6ec05c1877910ee3ea54bec1faab0",
+    "provenance/original_hashes.json": "809e4fd3565f0417fbd9f72744355d4a048e3fe91af0ed8c0bc964619b2fed4f"
+  },
+  "modified_parent_files": [
+    "README.md",
+    "SCOPE_AND_RIGHTS.md",
+    "CHECKSUMS.sha256",
+    "data/sources.jsonl"
+  ],
+  "added_files": [
+    "QUICKSTART.md",
+    "data/aggregate_confusion.json",
+    "provenance/reanalysis_extension.json",
+    "results/primary_point_estimates.json",
+    "scripts/aggregate_reanalysis.py"
+  ],
+  "recalculation": {
+    "input": "data/aggregate_confusion.json",
+    "script": "scripts/aggregate_reanalysis.py",
+    "reference_output": "results/primary_point_estimates.json",
+    "source": "current manuscript aggregate counts, not participant files",
+    "model_inference": false,
+    "confidence_intervals_recomputed": false
+  },
+  "historical_hashes": "provenance/original_hashes.json is inherited unchanged; original and projected hashes keep their distinct roles",
+  "rights": "Provided for confidential peer-review assessment only; public release and general reuse licensing are deferred until acceptance.",
+  "source_status_translation": {
+    "previous_candidate_sha256": "b136ba6b1d3fa22933863c423d2de6d9d2429c7e2d0fab81f8a0ca6ade8d30c2",
+    "file": "data/sources.jsonl",
+    "field": "source_files[0].source_side",
+    "item_ids": [
+      "H013",
+      "H017",
+      "H046",
+      "H049"
+    ],
+    "from_language": "Korean",
+    "to_value": "unverified",
+    "previous_file_sha256": "70e5c11ec970f335aedb07dda3a6407382e154385161dc699fb7c91ee2705610",
+    "translated_file_sha256": "5dfe87470433dd71ee8acd6a02383423745b058baedc77115cac0303ae8ca675",
+    "meaning": "Translation only; all four source identities remain unverified."
+  },
+  "removed_parent_files": [
+    "TOOLING.md"
+  ],
+  "distribution": {
+    "purpose": "confidential assessment by journal editors and peer reviewers",
+    "public_release": false,
+    "public_redistribution_authorized": false,
+    "public_license_decision": "deferred until acceptance"
+  }
+}

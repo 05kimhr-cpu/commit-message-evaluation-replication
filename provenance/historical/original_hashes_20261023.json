@@ -1,0 +1,149 @@
+{
+  "status": "UNPUBLISHED local candidate; not author-approved",
+  "historical_public_doi": "10.5281/zenodo.22858265",
+  "historical_github_commit": "d462b95be14c1d1b8877a3e9ee0c3507c9982d6a",
+  "source_github_archive_sha256": "e8d974b77b15e1cb85e500fb36cd5fc3911b430840dcfc9115d55b6ab6bf03b4",
+  "original_public_files_sha256": {
+    ".gitignore": "5eca775de81ca3ad4fcdebbcd9dfdd83d2aaf03f9411731e10e3abc0ebeed059",
+    "CHECKSUMS.txt": "a565862b18e66c7e59e58173b64896c30a17ff063eb2ba40c0d8e5917bf4ba55",
+    "MODEL_PINS.md": "1f83499bf9c9a3d171a40b3ed4d87ec070b8ce8dbc04c5bf8d9f9963c9827c47",
+    "README.md": "7c184b914288232d58e7c8e93b622b6120c43b03c0d50c302e784c1fa2ae783e",
+    "data/heldout_final_result.json": "cc72ca3ed257533345519d379608caf4c28e1969bee04ed15982703ea0c543b7",
+    "data/heldout_gold_references.jsonl": "162993a69026c885bd1f094ab6ea671e4f1917d0033a64fe8b36797625a10c25",
+    "data/heldout_items.jsonl": "aed18fcfc88be009f366fc1c4a128af479aa527c406b8cc683ee693fb99344b1",
+    "data/heldout_key.csv": "b6690bc2b11de28c332ee6706d4db4c9550e64b8429efb0470d19ae3ef3efd20",
+    "data/predictions/code_nli.jsonl": "bc978b49dfc6375a461678a2216613f258292169e5e2770ada61618140a7ef2a",
+    "data/predictions/dev_reference_metrics.jsonl": "d7d3212cfa5d415885685e570d19828532d6795f03a38e04cb49b4285bea4b97",
+    "data/predictions/judge_14b.jsonl": "712b476cf4f13b759fb6008d072072ddebbe73c048460e54e7aef3fb2c0d8287",
+    "data/predictions/judge_32b.jsonl": "28ac281f2f7470daa18091c14447ada60c9e3ddca7f1ac977c2fc554df9df364",
+    "data/predictions/judge_codestral.jsonl": "d3b09c83f4d126fb9fb39a5d13b71ba442b81e5f16683cbf7f86306b390b5746",
+    "data/predictions/judge_generic_prompt.jsonl": "ef089d1191c70f72a902f9e90226f13b926f966250a121e5c9896f6151aad6d5",
+    "data/predictions/reference_metrics.jsonl": "e2236d5539a810ce93f216ada0d8ba63df02c9649d8358251b321bf92bf5c24b",
+    "figures/fig1_metric_vs_human_heldout.pdf": "4a14d4dd553440626d7800f2719dbb68dd3b9f6198858c838178a0710e984734",
+    "figures/fig3_robustness.pdf": "a33553bf012dacc32ad4ca71bac74527764c06cea7728cdba8a578752832fd19",
+    "preregistration/DEVIATIONS.md": "ff8af21a9a6d67f87171145bc0b66f5dcca944221ef08724cc3f22ffc7d25f71",
+    "preregistration/protocol.md": "52842da45c33af648ca2d10e6738b0099daa8dd432b3da7d5826a00498b20a35",
+    "preregistration/protocol_en.md": "d0127a5ecb3bb4b5205d48f58f4d9be1e6ecea77bde937e2f35867bf60984196",
+    "preregistration/seal.txt": "07bb9b39188e10618086da72491b9eadb911358e3c09041c10431e6228329958",
+    "requirements.txt": "8b0e20ba5f1672c2af26ec2146e4482b14c0eab8985462e8f50c421981204880",
+    "scripts/analyze.py": "bc23d57bf940f19132ef39f12f9dd4ef8cc6ec05c1877910ee3ea54bec1faab0",
+    "scripts/build_heldout_sample.py": "bcf6939186b5375a93e5d9aeac1661b45c8ee115e0b55a86e10fedc605f1803b",
+    "scripts/make_figures.py": "325ed98d09c45045d3c283b24387f017c5038b0d8c91e78edb7ce9b43d74306f",
+    "scripts/run_llm_judge.py": "d5c16aad4f226d444b8aa3ff2463555403641b389732941c4120a7ebfdfdc486",
+    "scripts/score_reference_metrics.py": "4a80eb2e2683ece5f3fcf7f2cef3810e451dc2eec68696da12044625e5bb7ffd",
+    "scripts/score_reference_metrics_vs_gold.py": "1038bc9ec7c51f5e2e771df90b733d5b2f919fbd351bc4e26b679f2a2ebb86a9"
+  },
+  "historical_seal_hash_claims": {
+    "0ec8219ff7f1dd6077ce1c246efeec0b20b95939acec7910774dabeb31c0f1f5": "19_judge_consequence.py",
+    "52842da45c33af648ca2d10e6738b0099daa8dd432b3da7d5826a00498b20a35": "HELDOUT_PROTOCOL.md",
+    "aed18fcfc88be009f366fc1c4a128af479aa527c406b8cc683ee693fb99344b1": "heldout_items.jsonl",
+    "b6690bc2b11de28c332ee6706d4db4c9550e64b8429efb0470d19ae3ef3efd20": "heldout_key.csv",
+    "28ac281f2f7470daa18091c14447ada60c9e3ddca7f1ac977c2fc554df9df364": "heldout_judge.jsonl",
+    "712b476cf4f13b759fb6008d072072ddebbe73c048460e54e7aef3fb2c0d8287": "heldout_judge_14b.jsonl",
+    "e24ef73257acf731886300c564d2f3a73ce1addf8f7815eed717a19d64e7df9b": "heldout_metrics.jsonl",
+    "bc978b49dfc6375a461678a2216613f258292169e5e2770ada61618140a7ef2a": "heldout_codeaware/codeaware_scores.jsonl"
+  },
+  "projections": {
+    "data/predictions/judge_32b.jsonl": {
+      "original_file": "data/predictions/judge_32b.jsonl",
+      "retained_fields": [
+        "item_id",
+        "judge_corr"
+      ],
+      "rows": 160,
+      "original_sha256": "28ac281f2f7470daa18091c14447ada60c9e3ddca7f1ac977c2fc554df9df364",
+      "projected_sha256": "80178f74d632cfae814796a1e2a323dd41db5769952a2a1317b67f358b1e0516"
+    },
+    "data/predictions/judge_14b.jsonl": {
+      "original_file": "data/predictions/judge_14b.jsonl",
+      "retained_fields": [
+        "item_id",
+        "judge_corr"
+      ],
+      "rows": 160,
+      "original_sha256": "712b476cf4f13b759fb6008d072072ddebbe73c048460e54e7aef3fb2c0d8287",
+      "projected_sha256": "3330b459bcdaf8b298750d466d094e9b89fa7b2c966057d4c1eb774661f41ac1"
+    },
+    "data/predictions/judge_codestral.jsonl": {
+      "original_file": "data/predictions/judge_codestral.jsonl",
+      "retained_fields": [
+        "item_id",
+        "judge_corr"
+      ],
+      "rows": 160,
+      "original_sha256": "d3b09c83f4d126fb9fb39a5d13b71ba442b81e5f16683cbf7f86306b390b5746",
+      "projected_sha256": "f54982cd4f2480baec06258a13521800355e908141cca08883ab00c170e579ae"
+    },
+    "data/predictions/judge_generic_prompt.jsonl": {
+      "original_file": "data/predictions/judge_generic_prompt.jsonl",
+      "retained_fields": [
+        "item_id",
+        "judge_corr"
+      ],
+      "rows": 160,
+      "original_sha256": "ef089d1191c70f72a902f9e90226f13b926f966250a121e5c9896f6151aad6d5",
+      "projected_sha256": "09b5ba3f26d573d93485d1ec3ed87aa4d66f3fc08a0bccf60e947d6f62821568"
+    },
+    "data/predictions/code_nli.jsonl": {
+      "original_file": "data/predictions/code_nli.jsonl",
+      "retained_fields": [
+        "item_id",
+        "dgf_codeaware",
+        "p_entail",
+        "p_neutral",
+        "p_contra"
+      ],
+      "rows": 160,
+      "original_sha256": "bc978b49dfc6375a461678a2216613f258292169e5e2770ada61618140a7ef2a",
+      "projected_sha256": "da4375bb7180bfe203cf5b6e491c16a142f378609bdfe38f177a43349dd215ab"
+    },
+    "data/predictions/reference_metrics.jsonl": {
+      "original_file": "data/predictions/reference_metrics.jsonl",
+      "retained_fields": [
+        "item_id",
+        "bleu4",
+        "rouge_l",
+        "chrf",
+        "meteor",
+        "bm25",
+        "bertscore",
+        "dgf"
+      ],
+      "rows": 160,
+      "original_sha256": "e2236d5539a810ce93f216ada0d8ba63df02c9649d8358251b321bf92bf5c24b",
+      "projected_sha256": "e2236d5539a810ce93f216ada0d8ba63df02c9649d8358251b321bf92bf5c24b"
+    },
+    "data/predictions/dev_reference_metrics.jsonl": {
+      "original_file": "data/predictions/dev_reference_metrics.jsonl",
+      "retained_fields": [
+        "item_id",
+        "bleu4",
+        "rouge_l",
+        "chrf",
+        "meteor",
+        "bm25",
+        "bertscore",
+        "dgf"
+      ],
+      "rows": 120,
+      "original_sha256": "d7d3212cfa5d415885685e570d19828532d6795f03a38e04cb49b4285bea4b97",
+      "projected_sha256": "d7d3212cfa5d415885685e570d19828532d6795f03a38e04cb49b4285bea4b97"
+    }
+  },
+  "aggregate_projection": {
+    "original_file": "data/heldout_final_result.json",
+    "retained_fields": [
+      "headline_tau",
+      "ci",
+      "ceiling",
+      "judge14",
+      "code_aware",
+      "n"
+    ]
+  },
+  "historical_code_copy": {
+    "original_file": "scripts/analyze.py",
+    "unchanged": true
+  },
+  "hash_semantics": "Original-file and candidate-file hashes have separate roles and may coincide; chronology is not independently certified."
+}

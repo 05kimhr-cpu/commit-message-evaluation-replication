@@ -1,0 +1,28 @@
+{
+  "status": "Preserved aggregate counts for the public materials copy",
+  "source": "Current manuscript tab_confusion.tex; not asserted to be in public v1.1.0",
+  "row_axis": "human consensus",
+  "column_axis": "saved primary 32B judge",
+  "labels": [
+    0,
+    1,
+    2
+  ],
+  "counts": [
+    [
+      9,
+      3,
+      0
+    ],
+    [
+      9,
+      18,
+      16
+    ],
+    [
+      3,
+      11,
+      91
+    ]
+  ]
+}

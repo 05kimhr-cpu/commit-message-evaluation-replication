@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "created_utc": "2026-12-03T09:11:15.600242+00:00",
+  "scope": "Three held-out human-rating files; item identifiers and recorded labels only",
+  "excluded_content": [
+    "language",
+    "diff",
+    "candidate_message",
+    "notes",
+    "workbook metadata"
+  ],
+  "label_values_changed": false,
+  "source_row_order_preserved": true,
+  "files": [
+    {
+      "path": "data/human_labels/rater_A.csv",
+      "rows": 160,
+      "columns": [
+        "item_id",
+        "correctness(0/1/2)",
+        "direction(0/1/2/NA)"
+      ],
+      "sha256": "df53373d2a7c945635960d3e5a717fa888ca4571bceacb5f564ca3671248c0c2",
+      "source_filename": "rater_A.xlsx",
+      "source_sha256": "3d8891390953088c67a82f6458e058fe663b2ed70edbf642513f1d0f12bb14d9"
+    },
+    {
+      "path": "data/human_labels/rater_B.csv",
+      "rows": 160,
+      "columns": [
+        "item_id",
+        "correctness(0/1/2)",
+        "direction(0/1/2/NA)"
+      ],
+      "sha256": "e6edc49ae347d5ea6343d9748a668209388ee0546829810ea49a263918b7d161",
+      "source_filename": "rater_B.xlsx",
+      "source_sha256": "233852900f5c08787974f6f3bd214c2734638b9fa05d47e2607397e6a1a13a27"
+    },
+    {
+      "path": "data/human_labels/adjudicator.csv",
+      "rows": 28,
+      "columns": [
+        "item_id",
+        "correctness(0/1/2)"
+      ],
+      "sha256": "9653842ae65abc9953420c6f866dbf1f621fcad8494ba1922e8cc933980fb61e",
+      "source_filename": "adjudicator.csv",
+      "source_sha256": "f776df05ccada5a3ccd5b95c96d7e6a96ceffaa72958ea09369b0fb77de15fae"
+    }
+  ]
+}

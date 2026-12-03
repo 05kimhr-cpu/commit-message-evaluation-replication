@@ -1,0 +1,243 @@
+{
+  "format_version": 1,
+  "prepared_utc": "2026-12-03T09:31:34.782759+00:00",
+  "status": "Prepared for public distribution; not uploaded by this packaging step",
+  "repository_url": null,
+  "release_tag": null,
+  "new_doi": null,
+  "article_title": "Human–LLM Alignment and Class-Level Disagreement in Commit-Message Evaluation",
+  "associated_manuscript_pdf_sha256": "d2545fc6262be9da4bc0371e7e595ea6e3acb553d18c012c654ee02d44dd19b8",
+  "parents": {
+    "confidential_supplement": {
+      "filename": "EMSE_peer_review_supplement.zip",
+      "sha256": "b0bc7a8446591a97f06a8835aa9724953c93871377df5ae2649189ca6a258536"
+    },
+    "public_rating_export": {
+      "filename": "EMSE_public_rater_labels_20261203.zip",
+      "sha256": "14ae74305891c0d612f89d98aa12fa7409205448317d601db60e9b88fc2ba4d8"
+    }
+  },
+  "historical_public_doi": "10.5281/zenodo.22858265",
+  "historical_doi_identifies_this_copy": false,
+  "new_model_inference": false,
+  "new_statistics": false,
+  "annotation_values_modified": false,
+  "historical_record_path_mappings": {
+    "provenance/original_hashes.json": "provenance/historical/original_hashes_20261023.json",
+    "provenance/reanalysis_extension.json": "provenance/historical/reanalysis_extension_20261027.json"
+  },
+  "historical_status_scope": "Status/distribution fields in provenance/historical describe the earlier candidates only",
+  "manifest_excludes": [
+    "provenance/public_package_manifest.json",
+    "CHECKSUMS.sha256"
+  ],
+  "parent_files_replaced": {
+    "CHECKSUMS.sha256": {
+      "parent_sha256": "64dcdb5fff0da9b53552c2f44d00b1da3499ab85a30886f6a012c78b2cf03e3e",
+      "reason": "Current public-copy documentation or current file checksums"
+    },
+    "QUICKSTART.md": {
+      "parent_sha256": "aa1f9ac17979219ca1a8e944518a20c73739de954a2557917477f9fcc3500798",
+      "reason": "Current public-copy documentation or current file checksums"
+    },
+    "README.md": {
+      "parent_sha256": "73d641ec060309f24f9ae0ec343bcd58b47bb1a5c95f6dd5ba255d09a464db34",
+      "reason": "Current public-copy documentation or current file checksums"
+    },
+    "SCOPE_AND_RIGHTS.md": {
+      "parent_sha256": "ecafa209b2607155dc9b9409291f0487df5f99d5a74bef0885bd2cba7dfe7ac6",
+      "reason": "Current public-copy documentation or current file checksums"
+    }
+  },
+  "files": {
+    "data/aggregate_confusion.json": {
+      "sha256": "060cfd6b7c0e864042b0c8be736d04cba7e4396c3309a369afea97c118004253",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/aggregate_confusion.json",
+        "sha256": "3ef231ced6832149f8342f0d934f666aab746f4dbdc8eb9b5600ac14ba5e963f",
+        "transformation": "status metadata only; all other JSON fields preserved",
+        "previous_status": "UNPUBLISHED aggregate-reanalysis candidate"
+      }
+    },
+    "data/aggregate_summary.json": {
+      "sha256": "46d1d907e57a4406c5aaea96a362e7bae2ff97b23ecc69db66e6731cbe2a4a6f",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/aggregate_summary.json",
+        "sha256": "46d1d907e57a4406c5aaea96a362e7bae2ff97b23ecc69db66e6731cbe2a4a6f",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/code_nli.jsonl": {
+      "sha256": "da4375bb7180bfe203cf5b6e491c16a142f378609bdfe38f177a43349dd215ab",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/code_nli.jsonl",
+        "sha256": "da4375bb7180bfe203cf5b6e491c16a142f378609bdfe38f177a43349dd215ab",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/dev_reference_metrics.jsonl": {
+      "sha256": "d7d3212cfa5d415885685e570d19828532d6795f03a38e04cb49b4285bea4b97",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/dev_reference_metrics.jsonl",
+        "sha256": "d7d3212cfa5d415885685e570d19828532d6795f03a38e04cb49b4285bea4b97",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/judge_14b.jsonl": {
+      "sha256": "3330b459bcdaf8b298750d466d094e9b89fa7b2c966057d4c1eb774661f41ac1",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/judge_14b.jsonl",
+        "sha256": "3330b459bcdaf8b298750d466d094e9b89fa7b2c966057d4c1eb774661f41ac1",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/judge_32b.jsonl": {
+      "sha256": "80178f74d632cfae814796a1e2a323dd41db5769952a2a1317b67f358b1e0516",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/judge_32b.jsonl",
+        "sha256": "80178f74d632cfae814796a1e2a323dd41db5769952a2a1317b67f358b1e0516",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/judge_codestral.jsonl": {
+      "sha256": "f54982cd4f2480baec06258a13521800355e908141cca08883ab00c170e579ae",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/judge_codestral.jsonl",
+        "sha256": "f54982cd4f2480baec06258a13521800355e908141cca08883ab00c170e579ae",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/judge_generic_prompt.jsonl": {
+      "sha256": "09b5ba3f26d573d93485d1ec3ed87aa4d66f3fc08a0bccf60e947d6f62821568",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/judge_generic_prompt.jsonl",
+        "sha256": "09b5ba3f26d573d93485d1ec3ed87aa4d66f3fc08a0bccf60e947d6f62821568",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/predictions/reference_metrics.jsonl": {
+      "sha256": "e2236d5539a810ce93f216ada0d8ba63df02c9649d8358251b321bf92bf5c24b",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/predictions/reference_metrics.jsonl",
+        "sha256": "e2236d5539a810ce93f216ada0d8ba63df02c9649d8358251b321bf92bf5c24b",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/sources.jsonl": {
+      "sha256": "5dfe87470433dd71ee8acd6a02383423745b058baedc77115cac0303ae8ca675",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "data/sources.jsonl",
+        "sha256": "5dfe87470433dd71ee8acd6a02383423745b058baedc77115cac0303ae8ca675",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "historical_code/analyze.py": {
+      "sha256": "bc23d57bf940f19132ef39f12f9dd4ef8cc6ec05c1877910ee3ea54bec1faab0",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "historical_code/analyze.py",
+        "sha256": "bc23d57bf940f19132ef39f12f9dd4ef8cc6ec05c1877910ee3ea54bec1faab0",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "provenance/historical/original_hashes_20261023.json": {
+      "sha256": "809e4fd3565f0417fbd9f72744355d4a048e3fe91af0ed8c0bc964619b2fed4f",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "provenance/original_hashes.json",
+        "sha256": "809e4fd3565f0417fbd9f72744355d4a048e3fe91af0ed8c0bc964619b2fed4f",
+        "transformation": "unchanged historical record, relocated"
+      }
+    },
+    "provenance/historical/reanalysis_extension_20261027.json": {
+      "sha256": "f23dc026a92cdd54ea14a6e001f7b4dc1337d382ae0f1bf1648553cfc53f06d9",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "provenance/reanalysis_extension.json",
+        "sha256": "f23dc026a92cdd54ea14a6e001f7b4dc1337d382ae0f1bf1648553cfc53f06d9",
+        "transformation": "unchanged historical record, relocated"
+      }
+    },
+    "results/primary_point_estimates.json": {
+      "sha256": "2ee3d65a60bd024c4204f46c8505d605589c1b24db59a1235bccd68843652118",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "results/primary_point_estimates.json",
+        "sha256": "2ee3d65a60bd024c4204f46c8505d605589c1b24db59a1235bccd68843652118",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "scripts/aggregate_reanalysis.py": {
+      "sha256": "458d351d20cbecb95db42a9d7ce75d2379a71c4fcb6966440b3a602b573e9f9e",
+      "origin": {
+        "parent": "confidential_supplement",
+        "path": "scripts/aggregate_reanalysis.py",
+        "sha256": "458d351d20cbecb95db42a9d7ce75d2379a71c4fcb6966440b3a602b573e9f9e",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/human_labels/rater_A.csv": {
+      "sha256": "df53373d2a7c945635960d3e5a717fa888ca4571bceacb5f564ca3671248c0c2",
+      "origin": {
+        "parent": "public_rating_export",
+        "path": "data/human_labels/rater_A.csv",
+        "sha256": "df53373d2a7c945635960d3e5a717fa888ca4571bceacb5f564ca3671248c0c2",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/human_labels/rater_B.csv": {
+      "sha256": "e6edc49ae347d5ea6343d9748a668209388ee0546829810ea49a263918b7d161",
+      "origin": {
+        "parent": "public_rating_export",
+        "path": "data/human_labels/rater_B.csv",
+        "sha256": "e6edc49ae347d5ea6343d9748a668209388ee0546829810ea49a263918b7d161",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "data/human_labels/adjudicator.csv": {
+      "sha256": "9653842ae65abc9953420c6f866dbf1f621fcad8494ba1922e8cc933980fb61e",
+      "origin": {
+        "parent": "public_rating_export",
+        "path": "data/human_labels/adjudicator.csv",
+        "sha256": "9653842ae65abc9953420c6f866dbf1f621fcad8494ba1922e8cc933980fb61e",
+        "transformation": "byte-identical copy"
+      }
+    },
+    "provenance/annotation_export_manifest.json": {
+      "sha256": "3cf0020420daa8dcce4e50ad029bcdfe2b145f3f59614b1fb8a9c88a21bd9b8b",
+      "origin": {
+        "parent": "public_rating_export",
+        "path": "MANIFEST.json",
+        "transformation": "byte-identical copy, relocated"
+      }
+    },
+    "QUICKSTART.md": {
+      "sha256": "9d9fa2646a45b70e0df8229260dc92925646dc7714f6958c36c096d8ea0c69e3",
+      "origin": {
+        "transformation": "documentation rewritten for the public file set"
+      }
+    },
+    "README.md": {
+      "sha256": "d9977fb971a9d472c881837d3719916fe2854021dfe105e240fbef08684922db",
+      "origin": {
+        "transformation": "documentation rewritten for the public file set"
+      }
+    },
+    "SCOPE_AND_RIGHTS.md": {
+      "sha256": "69fc0e2477846ff116b6ec036e1a371abff0f979c596704e0d7817465d3ad6c1",
+      "origin": {
+        "transformation": "documentation rewritten for the public file set"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "n": 160,
+  "tau_b": 0.5994985083345883,
+  "quadratic_weighted_kappa": 0.6483364937079814,
+  "exact_agreement": 0.7375,
+  "mae": 0.28125,
+  "per_class": [
+    {
+      "label": 0,
+      "human_support": 12,
+      "judge_support": 21,
+      "precision": 0.42857142857142855,
+      "recall": 0.75,
+      "f1": 0.5454545454545454
+    },
+    {
+      "label": 1,
+      "human_support": 43,
+      "judge_support": 32,
+      "precision": 0.5625,
+      "recall": 0.4186046511627907,
+      "f1": 0.48
+    },
+    {
+      "label": 2,
+      "human_support": 105,
+      "judge_support": 107,
+      "precision": 0.8504672897196262,
+      "recall": 0.8666666666666667,
+      "f1": 0.8584905660377359
+    }
+  ],
+  "macro_f1": 0.6279817038307605,
+  "always_accurate_exact_agreement": 0.65625,
+  "limitations": "Aggregate point estimates only; no per-item labels, inference, CIs, baseline correlations, or paired comparisons"
+}
