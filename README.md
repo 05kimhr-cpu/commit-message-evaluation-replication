@@ -2,7 +2,9 @@
 
 Materials for **Human–LLM Alignment and Class-Level Disagreement in Commit-Message Evaluation**.
 
-This copy combines preserved numerical outputs, source identities, analysis code, and public exports of the held-out human ratings. It is separate from the original confidential peer-review supplement. The current preparation status and file lineage are recorded in `provenance/public_package_manifest.json`; this archive does not assign a new repository URL, release tag, or DOI.
+This copy combines preserved numerical outputs, source identities, analysis code, and public exports of the held-out human ratings. It is separate from the original confidential peer-review supplement. Its primary public repository is [commit-message-evaluation-replication](https://github.com/05kimhr-cpu/commit-message-evaluation-replication). The repository and package are publicly accessible. The current publication status and file lineage are recorded in `provenance/public_package_manifest.json`; no release tag or new DOI is assigned in this archive.
+
+The following annotation statement describes the public version:
 
 The publicly released annotation files are derived from the original evaluation records. Only item identifiers and corresponding labels are retained in the public version. No annotation values were modified during this process.
 
@@ -58,4 +60,4 @@ The original confidential supplement and the separate public rating export remai
 
 The two JSON files in `provenance/historical/` retain their earlier status and distribution statements byte for byte. Those statements describe the earlier candidates, not the current package. Their old paths, table hashes, and seal claims remain historical references. Use `provenance/public_package_manifest.json` and `CHECKSUMS.sha256` for the current file set.
 
-Historical public v1.1.0 is a different file set at [Zenodo](https://doi.org/10.5281/zenodo.22858265) and the [existing GitHub repository](https://github.com/05kimhr-cpu/emse-commit-faithfulness-replication). That DOI does not identify this new copy. The historical package, its tag, and its history are not replaced or rewritten by this archive.
+The [existing Zenodo DOI](https://doi.org/10.5281/zenodo.22858265) identifies the earlier v1.1.0 archive. The current public package uses the GitHub repository linked above.

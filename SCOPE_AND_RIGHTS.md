@@ -2,7 +2,7 @@
 
 ## Current file set
 
-This is a separate copy prepared for public distribution through the authors' GitHub repository. It contains preserved numerical outputs, source identifiers/hashes, researcher-authored code, aggregate counts/results, and the approved ID-and-label exports of the three held-out rating files. It is no longer described as restricted to confidential reviewers. Actual posting, a repository URL, and any release identifier are separate from preparing this archive and are recorded as unassigned in the current manifest.
+This is a separate copy publicly available through the authors' designated GitHub repository: https://github.com/05kimhr-cpu/commit-message-evaluation-replication. It contains preserved numerical outputs, source identifiers/hashes, researcher-authored code, aggregate counts/results, and the approved ID-and-label exports of the three held-out rating files. It is no longer described as restricted to confidential reviewers. The repository and package are publicly accessible. The current manifest records the repository URL and verified public availability; no release tag or new DOI is assigned in this archive.
 
 The original confidential supplement remains unchanged. Its earlier distribution conditions and the earlier candidate statuses are retained as historical information in `provenance/historical/`; they do not describe the current copy's distribution scope.
 
